@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator v1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<!--This project is a simple calculator application, with buttons for digits and operations(+, -, *, /)-->
+<body>
+    <div id="calculator">
+        <input type="text" id="display" readonly>
+        <div id="buttons">
+            <table>
+                <tr>
+                    <td><button class="btn" data-value="1">1</button></td>
+                    <td><button class="btn" data-value="2">2</button></td>
+                    <td><button class="btn" data-value="3">3</button></td>
+                    <td><button class="operator" data-value="+">+</button></td>
+                    <td rowspan="2"><button class="btn calculate-btn" data-value="=">=</button></td>
+                </tr>
+                <tr>
+                    <td><button class="btn" data-value="4">4</button></td>
+                    <td><button class="btn" data-value="5">5</button></td>
+                    <td><button class="btn" data-value="6">6</button></td>
+                    <td><button class="operator" data-value="-">-</button></td>
+                    <!-- Calculate button continues here (rowspan) -->
+                </tr>
+                <tr>
+                    <td><button class="btn" data-value="7">7</button></td>
+                    <td><button class="btn" data-value="8">8</button></td>
+                    <td><button class="btn" data-value="9">9</button></td>
+                    <td><button class="operator" data-value="*">*</button></td>
+                    <td rowspan="2"><button class="btn clear-btn" data-value="C">Clear</button></td>
+                    <!-- Calculate button continues here (rowspan) -->
+                </tr>
+                <tr>
+                    <td colspan="3"><button class="btn zero-btn" data-value="0">0</button></td>
+                    <td><button class="operator" data-value="/">/</button></td>
+                    <!-- Calculate button continues here (rowspan) -->
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

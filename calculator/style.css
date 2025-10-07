@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+#calculator {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#display {
+    width: 90%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 0 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn {
+    width: 60px;
+    height: 60px;
+    font-size: 18px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #666;
+    color: white;
+}
+
+.operator {
+        width: 60px;
+    height: 60px;
+    font-size: 18px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #ff9500;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #777;
+}
+
+.calculate-btn {
+    height: 100%; /* This makes the button occupy the full height of its container */
+    min-height: 120px; /* approximately 4 × height of the normal button */
+    background-color: #ff9500;
+    color: white;
+}
+
+.zero-btn {
+    width: 100%; /* This makes the button occupy the full width of its container */
+    min-width: 180px; /* approximately 2 × width of the normal button */
+}
+
+.clear-btn {
+    height: 100%; /* This makes the button occupy the full height of its container */
+    min-height: 120px; /* approximately 2 × height of the normal button */
+    background-color: #ff9500;
+    color: white;
+}
